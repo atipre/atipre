@@ -29,7 +29,7 @@
 
 # 📄 Resume 
 
-[![Resume](https://img.shields.io/badge/Resume-0078D4?style=flat&logo=readme&logoColor=white&labelColor=555555)](https://github.com/atipre/atipre/blob/main/resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-0078D4?style=flat&logo=readme&logoColor=white&labelColor=555555)](https://github.com/atipre/atipre/blob/main/Aditya_Tipre_Resume_12_24_2.pdf)
 
 
 <hr style="border: none; height: 1px; background-color: #808080; margin: 20px 0;">
